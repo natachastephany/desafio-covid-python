@@ -3,10 +3,9 @@
 Análise exploratória em Python da base **Brasil.IO – COVID-19** (25/02/2020 a 30/07/2020), feita para o desafio *Investigue uma pergunta com Python*.
 
 ## Integrantes
-- _Nome 1_
-- _Nome 2_
-- _Nome 3_
-- _Nome 4_
+- Natacha Stephany Sousa da Silva
+- João Matheus Araújo Braga Martins
+- Samuel
 
 ## Base de dados
 - **Fonte:** [Brasil.IO](https://brasil.io/dataset/covid19/), espelhada no Kaggle em [`rafaelds/covid19-brasilio`](https://www.kaggle.com/datasets/rafaelds/covid19-brasilio)
